@@ -1,0 +1,29 @@
+{% extends "layout.html" %} {% block title %}
+<title>Login</title>
+{% endblock %} {% block content %}
+
+<h1 style="text-align: center">Login</h1>
+<form
+  style="display: flex; flex-direction: column; align-items: center"
+  method="POST"
+>
+  <div class="col-md-6">
+    <label for="email">Email</label>
+    <input type="text" id="email" class="form-control" name="email" required />
+  </div>
+  <div class="col-md-6">
+    <label for="password" class="col-sm-12 col-form-label-lg col-form-label-sm"
+      >Password</label
+    >
+    <input
+      type="password"
+      id="password"
+      class="form-control"
+      name="password"
+      required
+    />
+  </div>
+  <button type="submit" class="btn btn-primary">Login</button>
+</form>
+
+{% endblock %}
